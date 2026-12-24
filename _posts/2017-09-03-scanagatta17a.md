@@ -16,6 +16,7 @@ lastpage: 56
 page: 45-56
 order: 45
 cycles: false
+bibtex_author: Scanagatta, Mauro and Corani, Giorgio and Zaffalon, Marco
 author:
 - given: Mauro
   family: Scanagatta
