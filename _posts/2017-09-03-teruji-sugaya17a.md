@@ -20,6 +20,7 @@ lastpage: 140
 page: 129-140
 order: 129
 cycles: false
+bibtex_author: Yasuda, Norihito and Sugaya, Teruji and Minato, Shin-Ichi
 author:
 - given: Norihito 
   family: Yasuda
